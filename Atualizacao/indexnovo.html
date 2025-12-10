@@ -1,48 +1,58 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Site</title>
-    <style>
-        section{
-            margin: 20px;
-            padding: 20px;
-            border: 1px solid #ccc;
-        }
-    </style>
- 
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="" />
+    <title>XPTO.CO</title>         
 </head>
+
 <body>
 
-    <div class="tudo">
-        <div id="topo">
-            <big><h1>Bem-vindo à Empresa XPTO</h1></big>
-            <p>Soluções digitais desde 2000</p>
-        </div>
+    <!-- Banner / Header -->
+    <header class="banner">
+        <h1>Bem-vindo à Empresa XPTO</h1>
+        <p>Soluções digitais desde 2000</p>
+    </header>
 
-        <div style="padding: 40px; text-align: center;">
+    <!-- Conteúdo principal -->
+    <main>
+
+        <section>
             <h2>Nossos Serviços</h2>
-            <p class="texto-ruim">Este texto tem um contraste muito baixo e é difícil de ler.</p>
-            
-            <img src="C:\Users\lmm4\Documents\desafio_manutencao_LauraMarinho\imagensadd\xpto_.png" width="300" />
-            
-            <br><br>
-            
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
 
-        <div class="botoes">
-            <button id="meuBotao" style="padding: 20px; background: red; color: white;"></button>
-                CLIQUE AQUI
-            </button>
-        </div>
+            <p class="texto-ruim">
+                Este texto tem um contraste muito baixo e é difícil de ler.
+            </p>
 
-        <div id="rodape" style="background: #333; color: white; padding: 10px; text-align: center;">
-            <p>XPTO - Todos os direitos reservados</p>
-        </div>
-    </div>
+            <figure>
+                <img src="" 
+                     alt="Banner da empresa XPTO" />
+                <figcaption>Banner institucional da XPTO</figcaption>
+            </figure>
 
- 
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+        </section>
+
+        <!-- Botão CTA -->
+        <button id="meuBotao" class="cta">
+            CLIQUE AQUI
+        </button>
+
+        <!-- Área para mensagem acessível -->
+        <div id="status" aria-live="polite"></div>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <p>XPTO - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="assets/js/index.js" defer></script>
 </body>
 </html>
