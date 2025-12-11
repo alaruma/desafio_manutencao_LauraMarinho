@@ -1,4 +1,11 @@
+ORGANIZAÇÃO
+
 1. ver o codigo do indexbruto.html 
 2. separar em duas pastas o que é bruto e o que é novo
 3. Separar o que é css e js
 4. Fazer as alterações na div style referente a imagem . Adicionando uma nova imagem selecionada
+    antes de mudança no arquivo novostyle seguiremos com as outros tópicos da demanda.
+
+RESPONSIVIDADE
+ 1. abrir o devtools para avaliar a responsividade do site
+ 2. fazer as alterações necessarias para que o site fique responsivo
