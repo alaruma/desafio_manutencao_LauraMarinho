@@ -1,11 +1,21 @@
 ORGANIZAÇÃO
 
 1. ver o codigo do indexbruto.html 
-2. separar em duas pastas o que é bruto e o que é novo
-3. Separar o que é css e js
-4. Fazer as alterações na div style referente a imagem . Adicionando uma nova imagem selecionada
-    antes de mudança no arquivo novostyle seguiremos com as outros tópicos da demanda.
+2. separar as pastas dos documentos (css, js, imagensadd)
+3. criar os arquivos novoindex.css e indexfinal.js
+4. mover o codigo css para o arquivo novoindex.css
+5. mover o codigo js para o arquivo indexfinal.js
+6. fazer as ligações dos arquivos css e js no indexinfinito.html
+ACESSIBILIDADE
+ 1. Abrir o arquivo css/novoindex.css
+ 2. Fazer as alterações necessarias para que o site esteja de acordo com as normas de acessibilidade WCAG 2.1 AA
+ 3. Salvar o arquivo css/novoindex.css
+ aplicar alterações quando a paleta de cores para alteraçao de cores for fornecida
 
+ 
 RESPONSIVIDADE
  1. abrir o devtools para avaliar a responsividade do site
  2. fazer as alterações necessarias para que o site fique responsivo
+   21. Aplicação de Media Queries Otimizadas:
+a) Revisar as max-width do .container e as unidades de medida utilizando unidade relativas em %
+b) Revisar  e incluir o bloco @media (max-width: 600px) considerando transformá-lo para Mobile-First, ajustando as regras CSS para telas pequenas primeiro e depois utilizando min-width para telas maiores.
