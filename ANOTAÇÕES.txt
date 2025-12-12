@@ -6,6 +6,7 @@ ORGANIZAÇÃO
 4. mover o codigo css para o arquivo novoindex.css
 5. mover o codigo js para o arquivo indexfinal.js
 6. fazer as ligações dos arquivos css e js no indexinfinito.html
+
 ACESSIBILIDADE
  1. Abrir o arquivo css/novoindex.css
  2. Fazer as alterações necessarias para que o site esteja de acordo com as normas de acessibilidade WCAG 2.1 AA
