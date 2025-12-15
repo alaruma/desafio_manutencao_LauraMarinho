@@ -17,6 +17,8 @@ body {
     margin: 0 auto;
     padding: 20px;
     gap: 20px;
+    text-align: center;
+
 }
 
 header {
@@ -120,9 +122,11 @@ footer p {
     .figure img {
         width: 100%;
         height: auto;
+        text-align: center
     }
 }
 .figure img {
     width: 100%;
     height: auto;
+    text-align: center
 }
